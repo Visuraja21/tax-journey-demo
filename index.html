@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b2e2e" />
+    <title>Tax Return Filing — Concept Portal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="entry-gate" id="entry-gate" aria-label="Concept portal entry">
+      <div class="entry-visual"><div class="entry-mark"><i></i><i></i><i></i></div><span class="entry-orbit one"></span><span class="entry-orbit two"></span></div>
+      <div class="entry-card">
+        <p class="eyebrow">INCOME TAX RETURN · CONCEPT PROTOTYPE</p>
+        <h1>File your return,<br><em>one clear step at a time.</em></h1>
+        <p>This is a complete, simulated ITR filing journey for a self-filer. It uses demo documents and never connects to a government system.</p>
+        <div class="demo-account"><span class="avatar">RS</span><div><strong>Rhea Shah</strong><small>Demo taxpayer profile · no real PAN or personal data</small></div></div>
+        <button class="primary-button entry-button" data-action="enter-portal">Enter demo portal <span>→</span></button>
+        <small class="entry-note">Independent UX concept · all amounts, identities, records and outcomes are fictional.</small>
+      </div>
+      <div class="entry-footer"><span>Accessible on mobile</span><span>•</span><span>Demo data only</span><span>•</span><span>Built for self-filers</span></div>
+    </section>
+    <div class="demo-ribbon">
+      <span class="spark">✦</span> Independent concept portal — all identities, documents and financial data are simulated. Not affiliated with, endorsed by, or connected to any government service.
+    </div>
+
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary navigation">
+        <a class="brand" href="#home" data-route="home" aria-label="Tax Return home">
+          <span class="brand-mark"><i></i><i></i><i></i></span>
+          <span>Tax Return</span>
+        </a>
+        <p class="brand-subtitle">e-filing workspace · concept</p>
+
+        <nav class="nav-list">
+          <button class="nav-item active" data-route="home"><span class="nav-icon">⌂</span> My returns</button>
+          <button class="nav-item" data-route="documents"><span class="nav-icon">▤</span> Documents <b>4</b></button>
+          <button class="nav-item" data-route="filing"><span class="nav-icon">▣</span> Filing workspace</button>
+          <button class="nav-item" data-route="health"><span class="nav-icon">✦</span> Tax Health Check <b>2</b></button>
+          <button class="nav-item" data-route="return"><span class="nav-icon">≡</span> Preview & review</button>
+          <button class="nav-item" data-route="journey"><span class="nav-icon">↝</span> After filing</button>
+          <button class="nav-item" data-route="inbox"><span class="nav-icon">▤</span> Tax inbox <b>1</b></button>
+        </nav>
+
+        <div class="sidebar-footer">
+          <button class="help-link" data-action="open-help"><span>?</span> About this concept</button>
+          <div class="profile-chip"><span class="avatar">RS</span><span><strong>Rhea Shah</strong><small>FY 2025–26</small></span><em>⌄</em></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <button class="mobile-menu" aria-label="Open navigation">☰</button>
+          <div class="crumb"><span id="page-eyebrow">MY RETURNS</span><strong id="page-title">Your filing centre</strong></div>
+          <div class="top-actions">
+            <button class="icon-button" data-action="toggle-notifications" aria-label="Notifications"><span>♢</span><i></i></button>
+            <button class="demo-button" data-action="open-demo"><span>▷</span> Demo flow</button>
+          </div>
+        </header>
+
+        <section id="screen-home" class="screen active">
+          <div class="hero-panel">
+            <div class="hero-copy">
+              <p class="eyebrow"><span class="live-dot"></span> FY 2025–26 · SIMULATED RETURN</p>
+              <h1>Hi Rhea. Your return is <em>taking shape.</em></h1>
+              <p class="hero-description">We checked the information you shared and found three simple decisions. You don’t need to learn tax forms — just review what matters.</p>
+              <div class="hero-actions">
+                <button class="primary-button" data-route="health">See what needs attention <span>→</span></button>
+                <button class="text-button" data-action="open-explainer">How did you work this out? <span>↗</span></button>
+              </div>
+            </div>
+            <div class="readiness-card">
+              <div class="circle-progress" style="--progress: 73"><span id="readiness-number">73%</span></div>
+              <div><p>Return readiness</p><strong id="readiness-label">3 things to finish</strong><small>Usually 8–12 min</small></div>
+            </div>
+            <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+          </div>
+
+          <div class="home-grid">
+            <section class="focus-panel card">
+              <div class="section-heading"><div><p class="eyebrow">YOUR NEXT BEST STEP</p><h2>Finish with confidence</h2></div><button class="small-link" data-route="health">View all <span>→</span></button></div>
+              <div class="focus-list" id="focus-list">
+                <article class="focus-row urgent">
+                  <div class="row-number">01</div><div class="row-content"><span class="status-pill coral">Needs review</span><h3>Confirm your bank interest</h3><p>There’s a ₹6,400 difference between two records.</p></div><button class="row-action" data-route="health">Review <span>→</span></button>
+                </article>
+                <article class="focus-row warning">
+                  <div class="row-number">02</div><div class="row-content"><span class="status-pill amber">Your choice</span><h3>Choose your tax regime</h3><p>One option may save you ₹8,900 this year.</p></div><button class="row-action" data-route="return">Compare <span>→</span></button>
+                </article>
+                <article class="focus-row neutral">
+                  <div class="row-number">03</div><div class="row-content"><span class="status-pill mint">Quick confirm</span><h3>Check your capital gain</h3><p>We found one sale that needs your confirmation.</p></div><button class="row-action" data-route="health">Confirm <span>→</span></button>
+                </article>
+              </div>
+            </section>
+
+            <aside class="assistant-card card">
+              <div class="ai-icon">✦</div>
+              <p class="eyebrow">NIVARA GUIDE</p>
+              <h2>Tax words, made human.</h2>
+              <p>Ask about what you see. I’ll explain it based on this simulated return — not make decisions for you.</p>
+              <button class="assistant-prompt" data-action="ask-assistant">Why am I seeing bank interest? <span>→</span></button>
+              <button class="assistant-prompt" data-action="ask-assistant">What is a tax regime? <span>→</span></button>
+              <button class="outline-button" data-action="ask-assistant">Ask about your return <span>↗</span></button>
+            </aside>
+          </div>
+
+          <section class="return-snapshot">
+            <div class="section-heading"><div><p class="eyebrow">YOUR RETURN AT A GLANCE</p><h2>What we know so far</h2></div><button class="small-link" data-route="return">Open return <span>→</span></button></div>
+            <div class="snapshot-grid">
+              <article><span class="snapshot-icon green">↗</span><p>Income we found</p><strong>₹12,60,400</strong><small>Salary, interest & investments</small></article>
+              <article><span class="snapshot-icon blue">◫</span><p>Tax already paid</p><strong>₹1,09,600</strong><small>Based on mock Form 16</small></article>
+              <article><span class="snapshot-icon coral">₹</span><p>Estimated result</p><strong>₹18,420</strong><small>Potential refund · simulated</small></article>
+              <article><span class="snapshot-icon purple">▧</span><p>Return we recommend</p><strong>ITR-2</strong><small>Because investments are included</small></article>
+            </div>
+          </section>
+        </section>
+
+        <section id="screen-health" class="screen">
+          <div class="page-hero split-hero">
+            <div><p class="eyebrow"><span class="live-dot"></span> AI-ASSISTED REVIEW</p><h1>Your Tax Health Check</h1><p>Like a pre-flight check for your return: we compare the information you entered with your simulated records and surface only what needs a decision.</p></div>
+            <div class="score-wrap"><div class="score-ring"><span id="health-score">82</span><small>/100</small></div><div><strong id="health-title">Nearly ready</strong><p id="health-subtitle">2 reviews can make this stronger.</p></div></div>
+          </div>
+
+          <div class="health-layout">
+            <section class="issues-panel card">
+              <div class="section-heading"><div><p class="eyebrow">PRIORITISED FOR YOU</p><h2 id="issues-title">2 things need attention</h2></div><span class="scan-pill"><i></i> Checked just now</span></div>
+              <article class="issue-card active-issue" id="interest-issue">
+                <div class="issue-top"><span class="issue-icon coral">≠</span><div><span class="status-pill coral">Review needed</span><h3>Your bank interest doesn’t match</h3></div><button class="expand-button" data-action="toggle-interest" aria-label="Expand bank interest issue">⌃</button></div>
+                <div class="issue-explainer">
+                  <p>One record in this demo shows <strong>₹18,400</strong> of bank interest. Your draft currently includes <strong>₹12,000</strong>.</p>
+                  <div class="compare-row"><div><small>Reported record</small><strong>₹18,400</strong><span>Mock AIS record</span></div><span class="difference">₹6,400<br/><small>difference</small></span><div><small>Your draft</small><strong>₹12,000</strong><span>Current return</span></div></div>
+                  <div class="ai-explains"><span>✦</span><p><strong>In plain language:</strong> Interest earned on savings or deposits can be taxable. Please check the amount before we include it.</p><button data-action="open-ai-reason">Why this matters</button></div>
+                  <div class="issue-actions"><button class="primary-button small" data-action="confirm-interest">Use ₹18,400 <span>→</span></button><button class="text-button" data-action="custom-interest">Enter another amount</button></div>
+                </div>
+              </article>
+
+              <article class="issue-card" id="gain-issue">
+                <div class="issue-top"><span class="issue-icon amber">!</span><div><span class="status-pill amber">Quick confirm</span><h3>One investment sale needs a check</h3><p>Axis Bluechip Fund · sold 14 Feb</p></div><button class="expand-button" data-action="toggle-gain" aria-label="Expand investment issue">⌄</button></div>
+                <div class="issue-explainer hidden">
+                  <p>We found a mock sale with a gain of <strong>₹42,000</strong>. We’ve included it in your estimated return; tell us if that looks right.</p>
+                  <div class="transaction-detail"><span>Axis Bluechip Fund</span><span>Sold for ₹1,24,000</span><span class="gain-tag">Gain ₹42,000</span></div>
+                  <div class="issue-actions"><button class="primary-button small" data-action="confirm-gain">Looks right <span>→</span></button><button class="text-button" data-action="open-ai-reason">Explain capital gains</button></div>
+                </div>
+              </article>
+
+              <article class="issue-card passed-card"><div class="issue-top"><span class="issue-icon mint">✓</span><div><span class="status-pill mint">Looks good</span><h3>Your salary and tax paid match</h3><p>₹12,40,000 salary · ₹1,09,600 tax paid</p></div><span class="passed-note">No action</span></div></article>
+              <article class="issue-card passed-card"><div class="issue-top"><span class="issue-icon mint">✓</span><div><span class="status-pill mint">Looks good</span><h3>No deduction conflicts found</h3><p>We did not find duplicate claims in this demo.</p></div><span class="passed-note">No action</span></div></article>
+            </section>
+
+            <aside class="sources-panel">
+              <section class="source-card card"><p class="eyebrow">WHAT WE CHECKED</p><h3>Three records, one clear view.</h3><div class="source-row"><span class="source-badge form">F16</span><div><strong>Salary statement</strong><small>Mock employer data</small></div><i>✓</i></div><div class="source-row"><span class="source-badge ais">AI</span><div><strong>Annual info record</strong><small>Simulated income report</small></div><i>✓</i></div><div class="source-row"><span class="source-badge broker">MF</span><div><strong>Investment summary</strong><small>Mock broker statement</small></div><i>✓</i></div><button class="small-link full" data-action="open-explainer">How is this kept safe? <span>→</span></button></section>
+              <section class="tip-card"><span>✦</span><p><strong>You stay in control.</strong> The filing assistant explains differences and prepares choices. You always review before any simulated submission.</p></section>
+            </aside>
+          </div>
+        </section>
+
+        <section id="screen-return" class="screen">
+          <div class="page-hero"><p class="eyebrow">YOUR FILING DECISION</p><h1>A choice you can understand.</h1><p>We calculated both tax regimes from this simulated return. The recommendation is shown with its reasoning, so you can make the call.</p></div>
+          <div class="regime-layout">
+            <section class="regime-card recommended" id="new-regime-card"><div class="recommendation">Recommended for you</div><div class="regime-head"><span class="regime-symbol">N</span><div><p>New tax regime</p><h2>₹91,180 <small>estimated tax</small></h2></div></div><div class="saving-banner">You may save <strong>₹8,900</strong></div><ul><li><span>✓</span> Lower estimated tax in this scenario</li><li><span>✓</span> Fewer deductions to keep track of</li><li><span>✓</span> Your capital gain stays included</li></ul><button class="primary-button full" data-action="select-new">Choose New regime <span>→</span></button><button class="text-button centered" data-action="show-calculation">See calculation</button></section>
+            <section class="regime-card" id="old-regime-card"><div class="regime-head"><span class="regime-symbol old">O</span><div><p>Old tax regime</p><h2>₹1,00,080 <small>estimated tax</small></h2></div></div><p class="regime-blurb">This option could work better if you have more eligible deductions than the simulated records show.</p><ul><li><span>○</span> Allows some deduction claims</li><li><span>○</span> Needs supporting details</li><li><span>○</span> Higher tax in this scenario</li></ul><button class="outline-button full" data-action="select-old">Choose Old regime</button><button class="text-button centered" data-action="show-calculation">See calculation</button></section>
+          </div>
+          <section class="return-review card"><div class="section-heading"><div><p class="eyebrow">YOUR SIMULATED RETURN</p><h2>Simple summary, before you continue</h2></div><span class="status-pill mint" id="regime-status">New regime selected</span></div><div class="review-grid"><div><small>Total income</small><strong>₹12,60,400</strong><p>Salary, interest & capital gain</p></div><div><small>Tax already paid</small><strong>₹1,09,600</strong><p>From mock salary record</p></div><div><small>Estimated refund</small><strong>₹18,420</strong><p>Calculated from this demo</p></div><div class="review-action"><button class="primary-button" data-action="run-final-check">Run final check <span>✦</span></button><small>About 20 seconds · simulated</small></div></div></section>
+        </section>
+
+        <section id="screen-final" class="screen">
+          <div class="final-check-header"><div><p class="eyebrow"><span class="live-dot"></span> FINAL REVIEW COMPLETE</p><h1 id="final-heading">You’re ready for a final review.</h1><p id="final-copy">Your return is consistent based on the information in this demo. Take a moment to scan the summary, then submit when you’re comfortable.</p></div><div class="final-seal"><span>✓</span><strong id="final-score">100%</strong><small>ready</small></div></div>
+          <div class="final-grid"><section class="final-summary card"><div class="section-heading"><div><p class="eyebrow">WHAT WE CHECKED</p><h2>Everything in one place</h2></div><button class="small-link" data-route="return">Edit return <span>→</span></button></div><div class="check-row"><span>✓</span><div><strong>Income is accounted for</strong><p>Salary, interest and investment gain are included.</p></div><em>Done</em></div><div class="check-row"><span>✓</span><div><strong>Tax paid is included</strong><p>Matches your mock salary record.</p></div><em>Done</em></div><div class="check-row"><span>✓</span><div><strong>Tax regime is selected</strong><p id="final-regime-copy">New regime · your selected option.</p></div><em>Done</em></div><div class="check-row"><span>✓</span><div><strong>No action is pending</strong><p>We only surfaced decisions relevant to this demo.</p></div><em>Done</em></div></section><aside class="submit-card"><span class="submit-icon">↗</span><p class="eyebrow">READY WHEN YOU ARE</p><h2>Review, then submit.</h2><p>This is a prototype. The next step simulates submission and never sends anything to an external service.</p><button class="primary-button full" data-action="submit-return">Submit simulated return <span>→</span></button><small>By continuing, you confirm the demo details are correct.</small></aside></div>
+        </section>
+
+        <section id="screen-journey" class="screen">
+          <div class="journey-hero"><div><p class="eyebrow"><span class="live-dot"></span> POST-FILING CLARITY</p><h1>Your return, <em>explained.</em></h1><p id="journey-lead">You submitted a simulated return. Here’s what happens next, in plain language — and what, if anything, you need to do.</p></div><div class="journey-status"><span class="status-pill blue" id="journey-status">Processing</span><strong id="journey-status-label">We’re checking your return</strong><p id="journey-status-copy">Nothing is needed from you right now.</p></div></div>
+          <section class="journey-card card"><div class="section-heading"><div><p class="eyebrow">YOUR RETURN JOURNEY</p><h2>Every stage has a meaning</h2></div><button class="small-link" data-action="cycle-journey">Show next moment <span>→</span></button></div><div class="timeline" id="timeline"><article class="timeline-step complete"><i>✓</i><small>28 Jul</small><strong>Filed</strong><p>Your return was received.</p></article><span class="timeline-line complete"></span><article class="timeline-step complete"><i>✓</i><small>28 Jul</small><strong>Verified</strong><p>You confirmed it was yours.</p></article><span class="timeline-line active"></span><article class="timeline-step active"><i>◌</i><small>Now</small><strong>Processing</strong><p>We’re comparing records.</p></article><span class="timeline-line"></span><article class="timeline-step"><i>○</i><small>Next</small><strong>Decision</strong><p>Refund or an action.</p></article><span class="timeline-line"></span><article class="timeline-step"><i>₹</i><small>Then</small><strong>Money / action</strong><p>Clear next steps.</p></article></div></section>
+          <div class="after-grid"><section class="now-card card"><div class="section-heading"><div><p class="eyebrow">WHAT’S HAPPENING NOW</p><h2 id="now-title">We’re checking the information.</h2></div><span class="pulse-dot"></span></div><p id="now-copy">In this simulated stage, the return is being compared with records such as your salary, bank interest and tax paid. You do not need to repeatedly check a status page.</p><div class="next-action"><span>◎</span><div><small>WHAT YOU NEED TO DO</small><strong id="next-action-title">Nothing right now</strong><p id="next-action-copy">We’ll bring any decision to your inbox.</p></div></div></section><aside class="refund-card"><span class="refund-icon">₹</span><p class="eyebrow">ESTIMATED REFUND</p><h2>₹18,420</h2><p>Shown only as a simulated estimate. Final amounts always depend on the actual assessment.</p><button class="outline-button full" data-route="inbox">Open tax inbox <span>→</span></button></aside></div>
+        </section>
+
+        <section id="screen-inbox" class="screen">
+          <div class="page-hero inbox-head"><p class="eyebrow">YOUR TAX INBOX</p><h1>Only the things that matter.</h1><p>Instead of making you decode portal messages, your inbox separates action from updates — then explains what each one means.</p></div>
+          <div class="inbox-tabs"><button class="tab active" data-inbox="all">All <b>3</b></button><button class="tab" data-inbox="action">Action required <b>1</b></button><button class="tab" data-inbox="updates">Updates <b>2</b></button></div>
+          <section class="inbox-list" id="inbox-list"><article class="inbox-item action"><span class="inbox-symbol coral">!</span><div class="inbox-copy"><span class="status-pill coral">Action required</span><h3>Check the interest in your return</h3><p>A mock record and your draft show different amounts. Resolve this before submission.</p><small>Simulated · takes about 2 min</small></div><button class="primary-button small" data-route="health">Review <span>→</span></button></article><article class="inbox-item update"><span class="inbox-symbol blue">↝</span><div class="inbox-copy"><span class="status-pill blue">Waiting</span><h3>Your return is being processed</h3><p>We’re comparing your simulated return with the records we have.</p><small>Updated today</small></div><button class="outline-button small" data-route="journey">Track</button></article><article class="inbox-item done"><span class="inbox-symbol mint">✓</span><div class="inbox-copy"><span class="status-pill mint">Completed</span><h3>Your return was verified</h3><p>You confirmed the simulated return was yours.</p><small>28 Jul · 10:42 AM</small></div><button class="quiet-button" data-route="journey">View journey</button></article></section>
+        </section>
+      </main>
+    </div>
+
+    <div class="mobile-nav-overlay"></div>
+    <div class="toast" role="status" aria-live="polite"><span>✓</span><p id="toast-text">Saved in this demo.</p></div>
+
+    <div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+      <section class="modal" id="modal-content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" data-action="close-modal" aria-label="Close">×</button>
+        <div id="modal-body"></div>
+      </section>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
